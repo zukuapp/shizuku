@@ -1,7 +1,7 @@
 <!-- BEGIN ZUKU OFFICIAL BRAND -->
 <!-- markdownlint-disable MD033 MD041 -->
 <p align="center">
-  <a href="https://docs.zuzunza.com/">
+  <a href="https://zuku.kr/">
     <picture>
       <source media="(prefers-color-scheme: dark)"
         srcset="../docs/branding/zuku-logo-dark.png">
