@@ -1,7 +1,7 @@
 <!-- BEGIN ZUKU OFFICIAL BRAND -->
 <!-- markdownlint-disable MD033 MD041 -->
 <p align="center">
-  <a href="https://docs.zuzunza.com/">
+  <a href="https://zuku.kr/">
     <picture>
       <source media="(prefers-color-scheme: dark)"
         srcset="docs/branding/zuku-logo-dark.png">
@@ -14,14 +14,55 @@
 <!-- markdownlint-enable MD033 MD041 -->
 <!-- END ZUKU OFFICIAL BRAND -->
 
-# ZUKU 공개 개발 개요
+<!-- markdownlint-disable MD013 MD033 -->
+<p align="center">
+  <a href="https://zuku.kr/w/updates"><img alt="ZUKU 엔진 Shizuku III" src="https://img.shields.io/badge/ZUKU-Shizuku%20III-00BCF2"></a>
+  <img alt="CoreEngine XP" src="https://img.shields.io/badge/CoreEngine-XP-EC008C">
+  <a href="CHANGELOG.md"><img alt="버전 v27.26102701" src="https://img.shields.io/badge/version-v27.26102701-FFD600"></a>
+</p>
+<p align="center">
+  <a href="https://zuku.kr/">ZUKU</a> ·
+  <a href="https://docs.zuzunza.com/">개발 문서</a> ·
+  <a href="https://zuku.kr/w/updates">업데이트</a> ·
+  <a href="https://github.com/zukuapp/.github/blob/main/docs/repository-map.md">저장소 지도</a>
+</p>
+<!-- markdownlint-enable MD013 MD033 -->
 
-![version](https://img.shields.io/badge/version-v27.26102701-informational)
+# ZUKU 공개 개발 개요
 
 ## 개요
 
 ZUKU는 Trecillo(트레실로)가 만드는 창작·미디어 플랫폼입니다. 이 저장소는 개발
 문서의 길잡이입니다. 파일 형식과 API 필드의 기준은 각 저장소의 명세입니다.
+
+### 서비스
+
+| 서비스 | 내용 | 주소 |
+| --- | --- | --- |
+| SPEAK | 커뮤니티와 스레드 | <https://zuku.kr/b> |
+| HYPE | 그림·사진·영상·인터랙티브 작품 | <https://zuku.kr/h> |
+| SWIPE | 24시간 동안 공개하는 글·사진·짧은 브이로그 | <https://zuku.kr/s> |
+| JUMP | 브라우저 게임 | <https://zuku.kr/g> |
+| ZUKU AI Studio | AI와 대화하며 만드는 브라우저 게임 | <https://aist.zuku.kr/> |
+
+### 엔진 세대
+
+Shizuku는 ZUKU 엔진의 코드네임입니다. 현재 엔진은 10세대 Shizuku III입니다.
+
+| 세대 | 코드네임 | CoreEngine | 버전 계열 |
+| --- | --- | --- | --- |
+| 10 | **Shizuku III** (현재) | CoreEngine XP | 10.x (27.x) |
+| 9 | Shizuku II | CoreEngine IX | 9.x (27.x) |
+| 8 | Shizuku | CoreEngine 8 | 8.x (27.x) |
+| 7 | Shizuku | CoreEngine VI | 7.x (27.x) |
+| 6 | Waterscape | CoreEngine V | 6.x (26.x) |
+| 5 | Dyllis | CoreEngine 5 | 5.x |
+| 4 | neoTrinity | CoreEngine 4 | 4.x |
+
+판별 변경 사항과 빌드 번호는 [업데이트 내역](https://zuku.kr/w/updates)에
+있습니다.
+
+### 개발 문서
 
 | 찾는 내용            | 시작할 곳                                                                                                                                              |
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -59,7 +100,7 @@ ZWF1은 같은 `.zwf` 확장자를 쓰지만 별도 바이너리 형식입니다
 ## 이름과 기여
 
 사용자에게 표시하는 이름은 ZUKU, 회사명은 Trecillo(트레실로)입니다.
-`Shizuku`는 이 저장소에 남아 있는 이전 프로젝트명입니다. 현행 로고와 표기법은
+`Shizuku`는 엔진 코드네임이며 서비스 이름으로 쓰지 않습니다. 현행 로고와 표기법은
 [브랜드 문서](docs/07-frontend-design.md)를 따릅니다.
 
 문서 수정 절차는 [기여 안내](CONTRIBUTING.md)에 있습니다. 취약점은 공개 Issue
